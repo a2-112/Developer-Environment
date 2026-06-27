@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Developer DashBoard</title>
+  </head>
+  <body>
+    <header>
+      <h1>A Developer Dashboard</h1>
+    </header>
+
+    <main>
+      <aside>
+        <h2>DashBoard</h2>
+        <div id="item-container">
+          <button class="item active" data-section="today-task">
+            Today's Tasks
+          </button>
+          <button class="item" data-section="note">Notes</button>
+          <button class="item" data-section="bookmark">Bookmarks</button>
+          <button class="item" data-section="learning-progress">
+            Learning Progress
+          </button>
+          <button class="item" data-section="goals-project">
+            Goals/Projects
+          </button>
+        </div>
+      </aside>
+
+      <!------------------------------------------
+      /* Today Task Section */
+      ------------------------------------------>
+      <div class="section-container">
+        <section id="today-task" class="section">
+          <h2>Today's Task</h2>
+          <div id="create-task">
+            <div class="task">
+              <label for="title">Task Title:</label>
+              <input type="text" id="title" placeholder=" Enter task title" />
+            </div>
+            <div class="task">
+              <label for="add-task">Input Task:</label>
+              <input type="text" id="add-task" placeholder="Write a task" />
+            </div>
+            <div class="task">
+              <label for="date">Create Date:</label>
+              <input type="date" id="date" />
+            </div>
+            <button id="add-task-btn">Add Task</button>
+          </div>
+          <div id="task-container" class="display"></div>
+        </section>
+
+        <!------------------------------------------
+      /* Note Section */
+      ----------------------------------------->
+
+        <section id="note" class="section" hidden>
+          <h2>Notes</h2>
+          <div id="create-notes">
+            <div class="notes">
+              <label for="note-title">Note Title:</label>
+              <input
+                type="text"
+                id="note-title"
+                placeholder=" Enter note title"
+              />
+            </div>
+            <div class="notes">
+              <label for="textarea">Create Note:</label>
+              <textarea id="textarea"></textarea>
+            </div>
+            <button id="add-note-btn">Add Note</button>
+          </div>
+          <div id="notes-container" class="display"></div>
+        </section>
+
+        <!------------------------------------------ 
+      Bookmarks Section -->
+        <!-------------------------------------------->
+
+        <section id="bookmark" class="section" hidden>
+          <h2>Bookmarks</h2>
+          <div id="create-bookmark">
+            <div class="mark">
+              <label for="book-title">Bookmark Title:</label>
+              <input
+                type="text"
+                id="book-title"
+                placeholder=" Enter book title"
+              />
+            </div>
+            <div class="mark">
+              <label for="url">Url:</label>
+              <input type="url" id="url" placeholder="https://example.com" />
+            </div>
+            <button id="add-bookmark-btn">Add Bookmark</button>
+          </div>
+          <div id="bookmark-container" class="display"></div>
+        </section>
+
+        <!------------------------------------------ 
+      /* Learning progress Section */
+      ------------------------------------------>
+
+        <section id="learning-progress" class="section" hidden>
+          <h2>Learning Progress</h2>
+          <div id="create-progress">
+            <div class="progress">
+              <label for="topic">Topic Name:</label>
+              <input type="text" id="topic" placeholder="Create a Topic" />
+            </div>
+            <div class="progress">
+              <label for="completed">Completed Steps:</label>
+              <input type="number" id="completed" min="0" />
+            </div>
+            <div class="progress">
+              <label for="total-step">Total Steps:</label>
+              <input type="number" id="total-step" min="0" />
+            </div>
+            <button id="add-progress">Add Progress</button>
+          </div>
+          <div id="progress-container" class="display"></div>
+        </section>
+
+        <!------------------------------------------
+      /*Goal/Project Section */
+      ------------------------------------------>
+
+        <section id="goals-project" class="section" hidden>
+          <h2>Goals and Projects</h2>
+          <div id="create-goal">
+            <div class="goal">
+              <label for="goal-title">Title:</label>
+              <input type="text" id="goal-title" placeholder="Create a Title" />
+            </div>
+            <div class="goal">
+              <label for="description">Description:</label>
+              <textarea name="description" id="description"></textarea>
+            </div>
+            <div class="goal">
+              <label for="deadline">Deadline:</label>
+              <input type="date" id="deadline" />
+            </div>
+            <div class="goal">
+              <select name="status-badge" id="status-badge">
+                <option value="">Choose Status</option>
+                <option value="not-started">Not Started</option>
+                <option value="in-progress">In Progress</option>
+                <option value="completed">Completed</option>
+              </select>
+            </div>
+            <button id="add-goal">Add Goal</button>
+          </div>
+          <div id="goal-container" class="display"></div>
+        </section>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
